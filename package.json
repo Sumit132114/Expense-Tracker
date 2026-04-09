@@ -1,0 +1,15 @@
+{
+  "name": "spendsmart-expense-tracker",
+  "version": "1.0.0",
+  "description": "SpendSmart — MERN Full-Stack Expense Tracker",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "build": "bash render-build.sh",
+    "render-build": "bash render-build.sh",
+    "start": "cd backend && node server.js"
+  },
+  "author": "Pranav",
+  "license": "MIT"
+}
